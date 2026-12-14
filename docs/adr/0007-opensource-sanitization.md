@@ -26,4 +26,4 @@
 
 ## 落地检查
 
-每阶段合并前用搜索扫品牌私有路径、真实域名、密钥、Team ID。示例数据继续走 [`examples/catalog.example.json`](../../examples/catalog.example.json)。
+每阶段合并前用搜索扫品牌私有路径、真实域名、密钥、Team ID、家庭称呼、本机用户名、实机截图。README / FUNDING / 封面不要链到维护者其它产品站。布局 fixture 和测试路径只用占位（`/Users/me/workspace`、`/tmp/opc-fellows/...`）。示例数据继续走 [`examples/catalog.example.json`](../../examples/catalog.example.json)。

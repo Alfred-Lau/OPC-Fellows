@@ -35,7 +35,7 @@ const clock = '2026-09-15T03:00:00.000Z'
 function project(overrides: Partial<ThreadRecord> = {}): ThreadRecord {
   return {
     id: 'thread:user:poem',
-    title: '古诗图文素材',
+    title: '示例项目',
     kind: 'user',
     agentIds: ['rumi'],
     workspaceAgentId: 'rumi',
@@ -46,12 +46,13 @@ function project(overrides: Partial<ThreadRecord> = {}): ThreadRecord {
 }
 
 test('海框芯片：有文件夹显示目录名，否则显示本机名', () => {
-  assert.equal(folderLabel('/Users/yu/申城'), '申城')
-  assert.deepEqual(composerContextChip({ folderPath: '/Users/yu/申城', hostName: 'opc.local' }), {
+  assert.equal(folderLabel('/tmp/opc-fellows/demo-project'), 'demo-project')
+  assert.deepEqual(composerContextChip({ folderPath: '/tmp/opc-fellows/demo-project', hostName: 'opc.local' }), {
     kind: 'folder',
-    label: '申城',
-    title: '/Users/yu/申城',
+    label: 'demo-project',
+    title: '/tmp/opc-fellows/demo-project',
   })
+  assert.equal(folderLabel('/tmp/申城'), '申城')
   assert.equal(composerContextChip({ hostName: '申城' }).kind, 'host')
   assert.equal(composerContextChip({ hostName: '申城' }).label, '申城')
 })

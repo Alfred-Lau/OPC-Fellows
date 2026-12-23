@@ -15,14 +15,14 @@ test('海框展示层用字符串拆目录名，不依赖 node:path', () => {
   assert.equal(folderLabel('/tmp/opc-fellows/demo-project'), 'demo-project')
   assert.equal(folderLabel('/tmp/opc-fellows/demo-project/'), 'demo-project')
   assert.equal(folderLabel('C:\\work\\demo-project'), 'demo-project')
-  assert.equal(folderLabel('/tmp/申城'), '申城')
+  assert.equal(folderLabel('/tmp/opc-fellows/工作区'), '工作区')
   assert.deepEqual(composerContextChip({ folderPath: '/tmp/opc-fellows/demo-project', hostName: 'opc.local' }), {
     kind: 'folder',
     label: 'demo-project',
     title: '/tmp/opc-fellows/demo-project',
   })
-  assert.deepEqual(contextFileFromPath('/tmp/申城/readme.md'), {
-    path: '/tmp/申城/readme.md',
+  assert.deepEqual(contextFileFromPath('/tmp/opc-fellows/工作区/readme.md'), {
+    path: '/tmp/opc-fellows/工作区/readme.md',
     name: 'readme.md',
   })
 })

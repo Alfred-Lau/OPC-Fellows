@@ -34,6 +34,7 @@ const FORBIDDEN_IN_PUBLIC = [
   'SoloKit · bitou.tech',
   '榆关',
   '硬核老 K',
+  '破晓老 K',
   '妈妈和Jimmy',
   '/Users/yu/',
   '@solokit/',
@@ -107,5 +108,7 @@ test('测试夹具不用运营者本机路径', () => {
     const text = readFileSync(file, 'utf8')
     assert.doesNotMatch(text, /\/Users\/yu\//, `${rel} 不应出现 /Users/yu/`)
     assert.doesNotMatch(text, /硬核老 K/, `${rel} 不应出现个人显示名`)
+    assert.doesNotMatch(text, /破晓老 K/, `${rel} 不应出现个人显示名`)
+    assert.doesNotMatch(text, /申城/, `${rel} 不应出现运营者项目名`)
   }
 })
